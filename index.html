@@ -1,340 +1,182 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Autonome en Guemara — Cours particuliers avec Rav Yoël Yaacov Laguerre</title>
-  <meta name="description" content="Un pas de plus vers l'autonomie en Guemara. Cours particuliers Zoom avec Rav Yoël Yaacov Laguerre. Méthode Bakibadaf. Séance d'essai gratuite." />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-
-  <link rel="stylesheet" href="style.css" />
-<style>
-:root{--fond:#fff;--fond-alt:#f5f3ef;--texte:#102039;--texte-doux:#34445b;--texte-leger:#59677a;--or:#d8b66b;--or-clair:#ebcf91;--bleu:#172c4b;--bleu-clair:#7b293c;--max:900px}
-.hero{background:radial-gradient(ellipse at 50% 0%,#263b58 0%,#101d35 58%,#0b1629 100%);color:#fff}.hero__logo-titre,.hero__titre{color:#fff}.hero__sous-logo,.hero-tagline,.hero-app a{color:#e7c77f}.hero__sous-titre{color:#e5ebf2}.hero-tagline{font-weight:600;font-size:1.15rem;margin-bottom:1rem}.hero__image-wrap{border-color:#a78a50;max-width:460px;margin-bottom:28px}.hero-app{margin-top:1.4rem}.btn{white-space:normal}.btn--or,.btn--or:hover,.etape__num,.tarif-card__badge{color:#102039}.btn--bordeaux{background:#762c40;border-color:#762c40}.btn--bordeaux:hover{background:#963b50;border-color:#963b50}.tarif-card__prix{color:#805b20}.center-cta{text-align:center;margin-top:1.5rem}.bilan-panel{background:#101d35;color:#f3f5f8;padding:clamp(20px,4vw,40px);border-radius:14px;border:1px solid #b99855}.bilan-panel ol{padding-left:1.4rem;margin-top:1rem}.bilan-panel li{margin:.5rem 0}.bilan-panel label,.bilan-panel a{color:#f1d28d}.bilan-panel .privacy-note{font-size:.83rem;color:#d6dfeb}.bilan-panel .formulaire{margin-top:1.5rem}.card-rav h3{margin:0;color:#102039}.card-rav p{color:#34445b}.formulaire__champ input,.formulaire__champ select,.formulaire__champ textarea{min-width:0;width:100%}a:focus-visible,button:focus-visible{outline:3px solid #b78c39;outline-offset:4px}@media(max-width:767px){.section{padding:44px 0}.hero .container{padding:0 20px}.hero__image-wrap{max-width:300px}.hero__cta .btn{max-width:100%}}
-</style><style>
-:root{--max:960px;--fond-alt:#f6f5f2;--or:#dabb7a;--or-clair:#efd39c}
-body{background:#fcfbf9}.hero{background:transparent;padding:24px 16px 42px}.hero .hero-frame{max-width:1000px;padding:clamp(20px,4vw,46px);border-radius:24px;background:radial-gradient(ellipse at 50% -30%,#293e5d,#101d32 66%,#0c1729);box-shadow:0 18px 55px #10203920;border:1px solid #b69a6138}.hero__logo-texte{margin-bottom:20px}.hero__logo-titre{font-family:var(--ff-corps);font-size:.85rem;letter-spacing:.13em;color:#e5c47d;font-weight:600}.hero__logo-ligne{width:85px;background:#bda064;height:1px;position:relative;margin-top:16px}.hero__logo-ligne:after{content:"";position:absolute;width:7px;height:7px;left:calc(50% - 3.5px);top:-3px;background:#dabb7a;transform:rotate(45deg);box-shadow:0 0 0 6px #17263d}.hero__titre{font-size:clamp(1.75rem,4vw,2.8rem);margin:0 auto 12px;max-width:800px}.hero-tagline{font-size:1.05rem;margin-bottom:14px}.hero__sous-titre{font-size:1rem;max-width:780px;margin:0 auto 24px}.hero__image-wrap{max-width:none;width:100%;margin:0 auto 20px;border-radius:14px;border:1px solid #c5a66b50;box-shadow:none}.hero__image{width:100%;aspect-ratio:16/8;object-fit:cover;max-height:440px}.hero__cta{display:grid;grid-template-columns:1fr;gap:10px}.hero__cta .btn{width:100%;max-width:none;border-radius:8px}.hero-outline{border:1px solid #dabb7a;color:#f1d18b;background:transparent}.hero-outline:hover{background:#ffffff0d;color:#fff}.hero-signature{color:#dbe3ef;margin:14px 0 6px;font-size:.9rem}.hero-bilan-link{color:#e9c985;font-size:.88rem;text-decoration:underline;text-underline-offset:4px}.hero-bilan-link:hover{color:white}.bilan-feature{text-align:center;padding:clamp(22px,4vw,42px);border-radius:18px;box-shadow:0 12px 35px #10203915}.eyebrow{font-size:.85rem;letter-spacing:.08em;font-weight:600;color:#e8c681;margin-bottom:14px}.bilan-feature h2{color:#fff;border:0;padding:0;margin:0 auto 14px;font-size:clamp(1.4rem,3vw,2rem)}.bilan-feature>p:not(.eyebrow){max-width:760px;margin-left:auto;margin-right:auto}.bilan-pillars{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0 12px}.bilan-pillars span{border:1px solid #b99a60;border-radius:8px;padding:10px 4px;color:#f0cc81;font-size:.95rem}.bilan-details summary{display:block;width:100%;border-radius:8px;list-style:none}.bilan-details summary::-webkit-details-marker{display:none}.bilan-details[open] summary{margin-bottom:20px}.bilan-content{text-align:left}.bilan-note{font-size:.83rem;margin-top:12px;color:#dbe3ef}.card-rav,.tarif-card{border-radius:16px}.section h2{text-wrap:balance}.section:not(#bilan) h2{border-bottom-color:#dabb7a66}.btn{border-radius:8px}.section .container{max-width:960px}@media(max-width:767px){.hero{padding:12px 10px 26px}.hero .hero-frame{padding:24px 14px}.hero__image-wrap{max-width:none}.hero__image{aspect-ratio:16/10}.hero__cta{align-items:stretch}.hero__cta .btn{max-width:none}.bilan-pillars span{font-size:.85rem}}
-</style></head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#142b32">
+  <title>Autonome en Guemara — Une méthode à vivre, un Rav pour vous guider</title>
+  <meta name="description" content="Lisez, traduisez, comprenez : essayez la méthode en quatre étapes. Avec Rav Yoël Yaacov Laguerre et Bakibadaf, avancez vers l’autonomie en Guemara. Bilan gratuit.">
+  <link rel="canonical" href="https://autonomeenguemara.fr/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Autonome en Guemara — Le plaisir de comprendre par vous-même">
+  <meta property="og:description" content="Une méthode à essayer. Un Rav pour vous guider. Découvrez votre prochaine étape avec un bilan pédagogique gratuit.">
+  <meta property="og:url" content="https://autonomeenguemara.fr/">
+  <meta property="og:image" content="https://autonomeenguemara.fr/images/hero-autonomeenguemara.jpg">
+  <meta property="og:image:alt" content="Une Guemara ouverte dans la lumière chaleureuse d’une bibliothèque">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preload" href="fonts/frank-ruhl-libre-hebrew-v23.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin-v21.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="vitrine.css?v=20261214-1">
+  <script src="vitrine.js?v=20261214-1" defer></script>
+  <noscript><style>#demo-tabs,#profile-tabs,.quiz-submit,#bilan-form,#word-meaning{display:none!important}.word-group{cursor:default}</style></noscript>
+</head>
 <body>
-
-  <!-- ═══════════════════════════════════════════
-       1. HERO
-  ════════════════════════════════════════════ -->
-  <section class="hero"><div class="container hero-frame"><div class="hero__logo-texte"><span class="hero__logo-titre">AUTONOME EN GUEMARA</span><span class="hero__logo-ligne"></span></div><h1 class="hero__titre">Apprenez à étudier la Guemara par vous-même.</h1><p class="hero-tagline">Un Rav. Une méthode. Une application.</p><p class="hero__sous-titre">Un accompagnement personnalisé pour progresser pas à pas, quel que soit votre niveau, vers l'autonomie dans l'étude.</p><div class="hero__image-wrap"><img src="images/hero-autonomeenguemara.jpg" alt="Étude de la Guemara" class="hero__image" loading="eager"></div><div class="hero__cta"><a href="#formulaire" class="btn btn--or">Réserver ma séance d'essai gratuite</a><a href="#bakibadaf" class="btn hero-outline">Découvrir l'application Bakibadaf</a></div><p class="hero-signature">Avec Rav Yoël Yaacov Laguerre</p><a class="hero-bilan-link" href="#bilan">Quel est votre niveau d'autonomie ? Faites votre bilan gratuit ↓</a></div></section>
-
-  <hr class="separateur" />
-
-<section class="section " id="profils"><div class="container"><h2>À chacun son chemin vers l’autonomie</h2><div class="cards-grid"><article class="card-rav"><h3>Initiation progressive</h3><p>Vous êtes débutant ? Laissez-vous guider pas à pas vers la maîtrise de votre premier texte de Guemara.</p></article><article class="card-rav"><h3>Perfectionnement</h3><p>Vous avez déjà des bases ? Identifiez les compétences qui vous manquent et franchissez un nouveau palier.</p></article></div></div></section><hr class="separateur" />  <!-- ═══════════════════════════════════════════
-       2. LA DOULEUR
-  ════════════════════════════════════════════ -->
-  <section class="section section--alt">
-    <div class="container">
-      <h2>Vous vous reconnaissez&nbsp;?</h2>
-      <p class="prose">Vous étudiez mais le vocabulaire vous freine, le raisonnement vous échappe ou vous avez l’impression de faire du surplace ? Avec un guide, une méthode structurée et un entraînement ciblé, vous pouvez progresser à votre rythme.</p>
-    </div>
-  </section>
-
-  <hr class="separateur" />
-
-  <!-- ═══════════════════════════════════════════
-       3. POURQUOI CETTE MÉTHODE EXISTE
-  ════════════════════════════════════════════ -->
-  <section class="section">
-    <div class="container">
-      <h2>Pourquoi j'ai créé cette méthode</h2>
-      <p class="prose">
-        Je suis Yoël Yaacov Laguerre. À mes débuts en Guemara, je me sentais seul face à un océan insaisissable — sans repères, sans guide. Je voyais bien qu'il y avait une structure logique, mais je n'étais pas initié.<br><br>
-        Pour en sortir, je suis retourné à la Yéchiva et parallèlement, j'ai développé ma propre méthode pour accélérer ma progression. Testée, améliorée, affinée pendant plus de 20 ans, auprès de grands noms rabbiniques de l'étude talmudique.<br><br>
-        Vraiment progresser dans l'étude de la Guemara est possible. Peu importe votre âge. Peu importe votre niveau de départ.<br><br>
-        Cela demande un guide à l'initiation, une méthode structurée et des efforts.<br><br>
-        C'est exactement ce que je propose.
-      </p>
-    </div>
-  </section>
-
-  <hr class="separateur" />
-
-<section class="section section--alt" id="methode"><div class="container"><h2>Une méthode pour apprendre à étudier</h2><p class="prose">Au-delà du texte étudié, développez des compétences que vous pourrez mobiliser dans de nouveaux textes.</p><div class="cards-grid"><article class="card-rav"><h3>Je lis</h3><p>Percevoir et lire précisément le texte qui se présente à moi.</p></article><article class="card-rav"><h3>Je traduis</h3><p>Identifier le sens des mots, expressions et phrases.</p></article><article class="card-rav"><h3>Je comprends</h3><p>Comprendre la structure, les raisonnements et les relations entre les éléments du texte.</p></article><article class="card-rav"><h3>J’approfondis</h3><p>Dégager des connaissances et des techniques réutilisables dans d’autres textes.</p></article></div></div></section><hr class="separateur" /><section class="section " id="bakibadaf"><div class="container"><h2>Bakibadaf : prolongez votre étude entre les cours</h2><p class="prose">L’application Bakibadaf met la méthode en pratique : lecture, traduction, compréhension et approfondissement. Avancez à votre rythme grâce aux parcours interactifs, aux exercices et aux autocorrections. Le Rav reste votre guide : l’application prolonge son enseignement.</p><div class="cards-grid"><div class="card-rav"><strong>Initiation pas à pas</strong></div><div class="card-rav"><strong>Texte et vocabulaire</strong></div><div class="card-rav"><strong>Exercices de compréhension</strong></div><div class="card-rav"><strong>Bilans et autocorrections</strong></div></div><p class="center-cta"><a class="btn btn--or" href="https://app.bakibadaf.com" target="_blank" rel="noopener">Découvrir Bakibadaf</a></p></div></section><hr class="separateur" /><section class="section section--alt" id="bilan"><div class="container"><div class="bilan-panel bilan-feature"><p class="eyebrow">BILAN PÉDAGOGIQUE GRATUIT</p><h2>Quel est votre véritable niveau d'autonomie en Guemara ?</h2><p>Découvrez vos acquis, identifiez vos difficultés et déterminez votre prochain objectif de progression grâce à un retour personnel du Rav.</p><div class="bilan-pillars"><span>Je lis</span><span>Je traduis</span><span>Je comprends</span><span>J’approfondis</span></div><details class="bilan-details"><summary class="btn btn--or">Faire mon bilan gratuit</summary><div class="bilan-content"><ol><li>Indiquez votre niveau, votre expérience, vos difficultés et votre objectif.</li><li>Je vous envoie un court texte adapté à votre niveau.</li><li>Envoyez-moi vos réponses vocales : lecture, traduction, compréhension et question méthodologique, selon votre niveau.</li><li>Je vous adresse un retour vocal personnalisé et vous oriente vers un parcours Bakibadaf adapté.</li></ol><form id="bilan-form" class="formulaire"><div class="formulaire__champ"><label for="b-prenom">Votre prénom</label><input id="b-prenom" autocomplete="given-name" required maxlength="100"></div><div class="formulaire__champ"><label for="b-niveau">Votre niveau</label><select id="b-niveau" required><option value="">Choisissez votre niveau</option><option>Débutant complet</option><option>Quelques bases</option><option>Étude régulière</option><option>Autonomie partielle</option></select></div><div class="formulaire__champ"><label for="b-objectif">Expérience, difficultés et objectif</label><textarea id="b-objectif" required maxlength="1000" rows="3"></textarea></div><p class="privacy-note">Vos réponses seront préparées dans WhatsApp. Vous choisissez ensuite de les envoyer au Rav. Ne communiquez pas de données sensibles.</p><button type="submit" class="btn btn--or btn--large">Continuer sur WhatsApp</button></form><p class="center-cta"><a href="https://wa.me/972528917509?text=Bonjour%20Rav%2C%20je%20souhaite%20b%C3%A9n%C3%A9ficier%20du%20bilan%20p%C3%A9dagogique%20gratuit%20en%20Guemara." target="_blank" rel="noopener">Ou contacter directement le Rav sur WhatsApp</a></p></div></details><p class="bilan-note">Sans engagement · Par WhatsApp</p></div></div></section><hr class="separateur" /><section class="section section--alt" id="accompagnement"><div class="container"><h2>Comment se déroule votre accompagnement</h2><div class="etape"><div class="etape__num">1</div><div class="etape__corps"><h3>Bilan pédagogique</h3><p>Nous identifions vos acquis, vos objectifs et les compétences à développer.</p></div></div><div class="etape"><div class="etape__num">2</div><div class="etape__corps"><h3>Cours particulier Zoom</h3><p>Nous étudions ensemble et travaillons les techniques adaptées à votre niveau.</p></div></div><div class="etape"><div class="etape__num">3</div><div class="etape__corps"><h3>Travail individuel sur Bakibadaf</h3><p>Vous vous entraînez entre les séances avec des parcours adaptés.</p></div></div><div class="etape"><div class="etape__num">4</div><div class="etape__corps"><h3>Retour au cours suivant</h3><p>Nous reprenons vos difficultés et construisons la prochaine étape.</p></div></div><div class="etape"><div class="etape__num">5</div><div class="etape__corps"><h3>Autonomie progressive</h3><p>Vous mobilisez vos acquis dans de nouveaux textes.</p></div></div></div></section><hr class="separateur" />  <!-- ═══════════════════════════════════════════
-       5. ILS RECOMMANDENT — RABBANIM
-  ════════════════════════════════════════════ -->
-  <section class="section" id="recommandations">
-    <div class="container">
-      <h2>Ils recommandent la méthode</h2>
-      <p class="section__sous-titre">Des Rabbanim qui ont analysé mon enseignement de près</p>
-
-      <div class="cards-grid">
-
-        <article class="card-rav">
-          <img src="images/rav_morali.png" alt="Rav Michaël Morali" class="card-rav__photo" loading="lazy" />
-          <div class="card-rav__corps">
-            <div class="card-rav__nom">Rav Michaël Morali</div>
-            <blockquote class="card-rav__citation">
-              "Je conseille vivement de suivre sa méthode, car c'est une révolution dans l'étude."
-            </blockquote>
-          </div>
-        </article>
-
-        <article class="card-rav">
-          <img src="images/rav_benchetrit.png" alt="Rav Ye'hia Benchetrit" class="card-rav__photo" loading="lazy" />
-          <div class="card-rav__corps">
-            <div class="card-rav__nom">Rav Ye'hia Benchetrit</div>
-            <blockquote class="card-rav__citation">
-              "L'étude de la Guemara devient accessible à tout le monde."
-            </blockquote>
-          </div>
-        </article>
-
-        <article class="card-rav">
-          <img src="images/rav_bentata.png" alt="Rav Yossef Bentata" class="card-rav__photo" loading="lazy" />
-          <div class="card-rav__corps">
-            <div class="card-rav__nom">Rav Yossef Bentata</div>
-            <blockquote class="card-rav__citation">
-              "J'ai personnellement apprécié la pédagogie."
-            </blockquote>
-          </div>
-        </article>
-
-        <article class="card-rav">
-          <img src="images/rav_hamou.png" alt="Rav Messod Hamou zatsal" class="card-rav__photo" loading="lazy" />
-          <div class="card-rav__corps">
-            <div class="card-rav__nom">Rav Messod Hamou <em>zatsal</em></div>
-            <blockquote class="card-rav__citation">
-              "Suivez son enseignement pour vous initier."
-            </blockquote>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <hr class="separateur" />
-
-  <!-- ═══════════════════════════════════════════
-       6. TÉMOIGNAGES ÉLÈVES
-  ════════════════════════════════════════════ -->
-  <section class="section section--alt" id="temoignages">
-    <div class="container">
-      <h2>Ce qu'en disent les élèves</h2>
-
-      <div class="temoignages-liste">
-
-        <blockquote class="temoignage">
-          <p>"Malgré le nombre d'années, mon niveau était sensiblement le même depuis plusieurs années. Dès les premiers cours, j'ai noté des progrès. En quatre mois j'ai fait des progrès que je n'ai pas faits en cinq ans."</p>
-          <footer>— <cite>Dan H.</cite></footer>
-        </blockquote>
-
-        <blockquote class="temoignage temoignage--alt">
-          <p>"Je peux vous garantir que je suis sur la voie de l'autonomie complète avec cette méthode."</p>
-          <footer>— <cite>Émile B.</cite></footer>
-        </blockquote>
-
-        <blockquote class="temoignage">
-          <p>"La Guemara était une montagne infranchissable qui est devenue accessible avec Rav Yaacov Laguerre."</p>
-          <footer>— <cite>Gabriel</cite></footer>
-        </blockquote>
-
-        <blockquote class="temoignage temoignage--alt">
-          <p>"Enfin une méthode efficace. J'ai suivi beaucoup de cours, mais la méthode de Rabbi Yoël Yaacov Laguerre est la plus aboutie. Des cours en direct, un cahier de l'élève, des QCM, on s'investit et on voit sa propre progression. Du jamais vu."</p>
-          <footer>— <cite>David Abeasis</cite></footer>
-        </blockquote>
-
-        <blockquote class="temoignage">
-          <p>"Je n'aurais jamais pu me lancer dans l'étude de la Guemara sans vous et sans cette formation. Maintenant, j'arrive bien mieux à comprendre et à mémoriser chaque partie de l'étude."</p>
-          <footer>— <cite>Nathan Arditti</cite></footer>
-        </blockquote>
-
-        <blockquote class="temoignage temoignage--alt">
-          <p>"J'arrive à lire, traduire et comprendre les Rachis qui me semblaient inaccessibles."</p>
-          <footer>— <cite>Israël M.</cite></footer>
-        </blockquote>
-
-      </div>
-    </div>
-  </section>
-
-  <hr class="separateur" />
-
-  <!-- ═══════════════════════════════════════════
-       7. QUI SUIS-JE
-  ════════════════════════════════════════════ -->
-  <section class="section" id="biographie">
-    <div class="container">
-      <h2>Yoël Yaacov Laguerre</h2>
-
-      <div class="bio">
-        <img
-          src="images/rav_yaacov.jpg"
-          alt="Rav Yoël Yaacov Laguerre"
-          class="bio__photo"
-          loading="lazy"
-        />
-        <div class="bio__texte">
-          <p>Formé pendant 10 années auprès des plus grands Maîtres du Talmud : Rav Messod 'Hamou, Rav Chlomo Frech, Rav Reouven O'hana, Rav Yossef Bentata, Rav Smadja.</p>
-          <p>Enseignant de Guemara depuis 2007 — en Yéchiva, en Collel, puis en ligne. Fondateur du site <strong>bakibadaf.com</strong> en 2019 (70 élèves par jour pendant le confinement), puis de l’application <strong><a href="https://app.bakibadaf.com" target="_blank" rel="noopener">app.bakibadaf.com</a></strong> en 2027. Plus de 20 ans de développement de la méthode. Aujourd’hui, l’application Bakibadaf prolonge cet enseignement avec des parcours interactifs.</p>
-          <p>Basé à Jérusalem. Cours particuliers Zoom pour francophones du monde entier.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <hr class="separateur" />
-
-  <!-- ═══════════════════════════════════════════
-       8. TARIFS
-  ════════════════════════════════════════════ -->
-  <section class="section section--alt" id="tarifs">
-    <div class="container">
-      <h2>Choisissez votre formule</h2>
-
-      <div class="tarifs-grid">
-
-        <article class="tarif-card">
-          <h3 class="tarif-card__titre">Coaching d'initiation</h3>
-          <div class="tarif-card__prix">120 ₪<span> / heure</span></div>
-          <ul class="tarif-card__liste">
-            <li>Cours particulier Zoom, 1 heure</li>
-            <li>Initiation progressive aux fondamentaux</li><li>Travail accompagné sur Bakibadaf</li>
-            <li>Adapté à votre niveau</li>
-            <li>Séance d'essai gratuite</li>
-          </ul>
-          <a href="#formulaire" class="btn btn--contour">Commencer</a>
-        </article>
-
-        <article class="tarif-card tarif-card--recommande">
-          <div class="tarif-card__badge">Recommandé</div>
-          <h3 class="tarif-card__titre">Coaching d'autonomie</h3>
-          <div class="tarif-card__prix">150 ₪<span> / heure</span></div>
-          <ul class="tarif-card__liste">
-            <li>Cours particulier Zoom, 1 heure</li>
-            <li>Formation approfondie à l’étude autonome</li><li>Travail ciblé sur Bakibadaf</li>
-            <li>Replay enregistré de la séance</li>
-            <li>PDF récapitulatif de la leçon</li>
-            <li>Suivi personnalisé de la progression</li>
-            <li>Séance d'essai gratuite</li>
-          </ul>
-          <a href="#formulaire" class="btn btn--or">Commencer</a>
-        </article>
-
-      </div>
-
-      <p class="tarifs__note">Paiement par virement bancaire ou PayPal. Facturation à la séance, sans engagement.</p>
-    </div>
-  </section>
-
-  <hr class="separateur" />
-
-  <!-- ═══════════════════════════════════════════
-       9. FORMULAIRE
-  ════════════════════════════════════════════ -->
-  <section class="section" id="formulaire">
-    <div class="container">
-      <h2>Commencer par une séance d'essai gratuite</h2>
-      <p class="section__sous-titre">Remplissez ce formulaire — je vous réponds dans les 24 heures.</p>
-
-      <form
-        action="https://formspree.io/f/xaewdpge"
-        method="POST"
-        class="formulaire"
-        id="contact-form"
-      >
-        <input type="hidden" name="_next" value="https://autonomeenguemara.fr/merci.html" />
-        <div class="formulaire__champ">
-          <label for="nom">Prénom et nom</label>
-          <input
-            type="text"
-            id="nom"
-            name="nom"
-            placeholder="Votre prénom et nom"
-            required
-            autocomplete="name"
-          />
-        </div>
-
-        <div class="formulaire__champ">
-          <label for="email">Email</label>
-          <input
-            type="email"
-            id="email"
-            name="email"
-            placeholder="votre@email.com"
-            required
-            autocomplete="email"
-          />
-        </div>
-
-        <div class="formulaire__champ">
-          <label for="niveau">Votre niveau actuel en Guemara</label>
-          <select id="niveau" name="niveau" required>
-            <option value="" disabled selected>Sélectionnez votre niveau</option>
-            <option value="debutant">Débutant complet</option>
-            <option value="vocabulaire">J'ai beaucoup de mal avec le vocabulaire</option>
-            <option value="raisonnements">J'ai les mots mais je ne comprends pas les raisonnements</option>
-            <option value="autonomie">Je souhaite apprendre à avancer par moi-même</option>
-            <option value="bases-autonomie">J'ai des bases mais je veux vraiment devenir autonome</option>
-          </select>
-        </div>
-
-        <div class="formulaire__champ">
-          <label for="objectif">Votre objectif en quelques mots</label>
-          <textarea
-            id="objectif"
-            name="objectif"
-            rows="4"
-            placeholder="Décrivez votre situation et ce que vous souhaitez atteindre…"
-          ></textarea>
-        </div>
-
-        <button type="submit" class="btn btn--or btn--large">Envoyer ma demande</button>
-      </form>
-
-      <p class="formulaire__whatsapp">
-        Ou écrivez-moi directement sur WhatsApp →
-        <a href="https://wa.me/972528917509" target="_blank" rel="noopener">wa.me/972528917509</a>
-      </p>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════
-       10. FOOTER
-  ════════════════════════════════════════════ -->
-  <footer class="footer">
-    <div class="container">
-      <p>© 2026 Yoel Yaacov Laguerre — Tous droits réservés</p>
-      <p class="footer__liens-sites">
-        <a href="https://app.bakibadaf.com" target="_blank" rel="noopener">app.bakibadaf.com</a>
-        &nbsp;|&nbsp;
-        <a href="https://autonomeenguemara.fr" target="_blank" rel="noopener">autonomeenguemara.fr</a>
-      </p>
-      <nav class="footer__reseaux" aria-label="Réseaux sociaux">
-        <a href="https://www.youtube.com/@bakibadaf" target="_blank" rel="noopener" aria-label="YouTube">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a2.995 2.995 0 0 0-2.107-2.12C19.416 3.5 12 3.5 12 3.5s-7.416 0-9.391.566A2.995 2.995 0 0 0 .502 6.186C0 8.18 0 12 0 12s0 3.82.502 5.814a2.995 2.995 0 0 0 2.107 2.12C4.584 20.5 12 20.5 12 20.5s7.416 0 9.391-.566a2.995 2.995 0 0 0 2.107-2.12C24 15.82 24 12 24 12s0-3.82-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
-          YouTube
-        </a>
-        <a href="https://www.linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          LinkedIn
-        </a>
-        <a href="https://www.facebook.com/bakibadaf" target="_blank" rel="noopener" aria-label="Facebook">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.235 2.686.235v2.97h-1.513c-1.491 0-1.956.93-1.956 1.886v2.268h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
-          Facebook
-        </a>
-        <a href="https://www.tiktok.com/@bakibadaf" target="_blank" rel="noopener" aria-label="TikTok">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.19 8.19 0 0 0 4.78 1.52V6.77a4.86 4.86 0 0 1-1.01-.08z"/></svg>
-          TikTok
-        </a>
-        <a href="https://www.instagram.com/bakibadaf" target="_blank" rel="noopener" aria-label="Instagram">
-          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
-          Instagram
-        </a>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#accueil" aria-label="Autonome en Guemara — accueil">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 11c-4-3-9-4-15-3v23c6-1 11 0 15 3 4-3 9-4 15-3V8c-6-1-11 0-15 3Z" stroke="currentColor" stroke-width="1.5"/><path d="M20 11v23M10 15c2.5 0 4.5.5 6 1.5M10 20c2.5 0 4.5.5 6 1.5M24 16.5c1.5-1 3.5-1.5 6-1.5M24 21.5c1.5-1 3.5-1.5 6-1.5" stroke="currentColor" stroke-width="1.5"/></svg>
+        <span>Autonome<span class="brand-sub">EN GUEMARA</span></span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" hidden><span>Menu</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.5"/></svg></button>
+      <nav class="site-nav" id="site-nav" aria-label="Navigation principale">
+        <a href="#methode">La méthode</a><a href="#profils">Votre parcours</a><a href="#biographie">Le Rav</a><a href="#tarifs">Les cours</a>
+        <a class="btn btn-small btn-dark" href="#bilan">Mon bilan gratuit <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
       </nav>
     </div>
-  </footer>
+  </header>
+  <main id="contenu">
+    <section class="hero" id="accueil" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="gold-line" aria-hidden="true"></span> Un Rav. Une méthode. Une application.</p>
+        <h1 id="hero-title">Ouvrez la Guemara.<br><em>Avancez par<br class="desktop-break"> <span class="no-break">vous-même.</span></em></h1>
+        <p class="hero-intro">Le plaisir de lire un texte, d’en saisir le sens et de suivre son raisonnement. Cela s’apprend, pas à pas, avec un accompagnement adapté à votre niveau.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#bilan">Faire mon bilan gratuit <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="hero-demo-link" href="#demo"><span class="play-icon" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="m6 6 12 12M6 18h12V6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Essayer la méthode</a></div>
+        <p class="hero-reassurance">Un retour personnel du Rav · Sans engagement</p>
+        <div class="hero-teacher"><img src="images/rav_yaacov.jpg" alt="" width="44" height="44"><p>Avec Rav Yoël Yaacov Laguerre<span>Cours particuliers en ligne · Francophones</span></p></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo-frame"><img class="hero-photo" src="images/hero-autonomeenguemara.jpg" width="1672" height="941" alt="Une Guemara ouverte sur une table, éclairée à la bougie, devant une bibliothèque" fetchpriority="high"><span class="photo-caption">Le goût de l’étude. La joie de comprendre.</span></div>
+        <a class="first-text" href="#demo" aria-label="Découvrir la méthode avec le début de la Michna Berakhot"><span class="first-text-label"><span>VOTRE PREMIER PAS</span><span class="round-arrow" aria-hidden="true">↗</span></span><span class="hebrew first-text-hebrew" lang="he" dir="rtl">מֵאֵימָתַי קוֹרִין אֶת שְׁמַע בְּעַרְבִית</span><span class="first-text-caption">Une phrase. Quatre étapes pour l’aborder.</span></a>
+      </div>
+      <div class="hero-bottom"><span>La tradition de l’étude</span><span class="hero-bottom-line" aria-hidden="true"></span><span>Une pédagogie pour avancer</span></div>
+    </section>
 
-<script>
-document.getElementById('bilan-form').addEventListener('submit',function(e){e.preventDefault();const val=id=>document.getElementById(id).value.trim();const message='Bonjour Rav, je souhaite bénéficier du bilan pédagogique gratuit.\nPrénom : '+val('b-prenom')+'\nNiveau : '+val('b-niveau')+'\nExpérience, difficultés et objectif : '+val('b-objectif');window.location.href='https://wa.me/972528917509?text='+encodeURIComponent(message);});
-</script></body>
+    <div class="trust-strip container" aria-label="Les repères de l’accompagnement">
+      <p><strong>Depuis 2007</strong><span>Enseignement de la Guemara</span></p><p><strong>4 étapes</strong><span>De la lecture à l’approfondissement</span></p><p><strong>À votre rythme</strong><span>Un Rav, des cours et Bakibadaf</span></p>
+    </div>
+
+    <section class="section method-section" id="methode" aria-labelledby="method-title">
+      <div class="container">
+        <div class="section-heading reveal"><div><p class="eyebrow">01 / FAITES L’EXPÉRIENCE</p><h2 id="method-title">Le déclic commence<br>par <em>une phrase.</em></h2></div><p>Avant de parler de la méthode, prenez un instant pour la vivre. Un court extrait de Michna, quatre regards complémentaires, et un premier repère pour votre étude.</p></div>
+        <div class="demo" id="demo">
+          <div class="demo-heading"><span><span class="status-dot" aria-hidden="true"></span> DÉCOUVERTE INTERACTIVE</span><span>Sans inscription</span></div>
+          <div class="demo-tabs" id="demo-tabs" aria-label="Les quatre étapes de la méthode">
+            <button class="demo-tab" id="demo-tab-0" type="button" data-step="0" aria-controls="demo-panel-0"><span class="tab-number">01</span><span><strong>Je lis</strong><small>Rencontrer le texte</small></span></button>
+            <button class="demo-tab" id="demo-tab-1" type="button" data-step="1" aria-controls="demo-panel-1"><span class="tab-number">02</span><span><strong>Je traduis</strong><small>Donner du sens aux mots</small></span></button>
+            <button class="demo-tab" id="demo-tab-2" type="button" data-step="2" aria-controls="demo-panel-2"><span class="tab-number">03</span><span><strong>Je comprends</strong><small>Suivre le raisonnement</small></span></button>
+            <button class="demo-tab" id="demo-tab-3" type="button" data-step="3" aria-controls="demo-panel-3"><span class="tab-number">04</span><span><strong>J’approfondis</strong><small>Retenir un réflexe</small></span></button>
+          </div>
+          <div class="demo-stage">
+            <section class="demo-panel reading-panel" id="demo-panel-0" aria-labelledby="demo-tab-0">
+              <p class="panel-kicker">PRENEZ LE TEMPS DE LIRE</p><h3>Une question, quatre groupes de mots.</h3><p class="panel-intro">Parcourez la phrase de droite à gauche. Repérez les groupes avant de chercher leur sens.</p>
+              <p class="hebrew hebrew-line" lang="he" dir="rtl"><span>מֵאֵימָתַי</span> <span>קוֹרִין</span> <span>אֶת שְׁמַע</span> <span>בְּעַרְבִית</span></p>
+              <div class="reading-cue"><span aria-hidden="true">←</span> <span>L’hébreu se lit de droite à gauche.</span></div>
+              <p class="demo-hint">Vous débutez ? Observez simplement les mots. À l’étape suivante, leur sens se dévoile.</p>
+            </section>
+            <section class="demo-panel translation-panel" id="demo-panel-1" aria-labelledby="demo-tab-1">
+              <p class="panel-kicker">LES MOTS PRENNENT SENS</p><h3>Reconstituez la question.</h3><p class="panel-intro">Sélectionnez un groupe pour découvrir sa traduction en contexte.</p>
+              <div class="word-groups" dir="rtl">
+                <button class="word-group" type="button" data-word="0" data-meaning="À partir de quand" aria-label="Traduire méémataï"><span class="hebrew" lang="he">מֵאֵימָתַי</span><span class="word-gloss" dir="ltr">À partir de quand</span></button>
+                <button class="word-group" type="button" data-word="1" data-meaning="récite-t-on" aria-label="Traduire korine"><span class="hebrew" lang="he">קוֹרִין</span><span class="word-gloss" dir="ltr">récite-t-on</span></button>
+                <button class="word-group" type="button" data-word="2" data-meaning="le Chéma" aria-label="Traduire et Chéma"><span class="hebrew" lang="he">אֶת שְׁמַע</span><span class="word-gloss" dir="ltr">le Chéma</span></button>
+                <button class="word-group" type="button" data-word="3" data-meaning="le soir" aria-label="Traduire béarvit"><span class="hebrew" lang="he">בְּעַרְבִית</span><span class="word-gloss" dir="ltr">le soir</span></button>
+              </div>
+              <p class="word-meaning" id="word-meaning" role="status" aria-live="polite">Chaque groupe apporte une partie de la question.</p>
+              <button class="text-button" type="button" id="translation-toggle" aria-controls="full-translation" aria-expanded="true" hidden>Voir la phrase complète <span aria-hidden="true">↓</span></button>
+              <p class="full-translation" id="full-translation">« À partir de quand récite-t-on le Chéma le soir ? »</p>
+            </section>
+            <section class="demo-panel comprehension-panel" id="demo-panel-2" aria-labelledby="demo-tab-2">
+              <p class="panel-kicker">DU SENS AU RAISONNEMENT</p><h3>Quelle est la question du texte ?</h3><p class="panel-intro">« À partir de quand récite-t-on le Chéma le soir ? »</p>
+              <form id="comprehension-form">
+                <fieldset class="quiz-options"><legend>Que cherche à déterminer la Michna dans cette question ?</legend>
+                  <label class="quiz-option"><input type="radio" name="comprehension" value="content" required><span class="quiz-letter" aria-hidden="true">A</span><span>Le contenu du Chéma.</span></label>
+                  <label class="quiz-option"><input type="radio" name="comprehension" value="start" required><span class="quiz-letter" aria-hidden="true">B</span><span>Le début du temps de récitation du Chéma du soir.</span></label>
+                  <label class="quiz-option"><input type="radio" name="comprehension" value="blessings" required><span class="quiz-letter" aria-hidden="true">C</span><span>Le nombre de bénédictions.</span></label>
+                </fieldset>
+                <button class="btn btn-dark quiz-submit" type="submit">Vérifier ma réponse <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              </form>
+              <div class="quiz-feedback" id="quiz-feedback" role="status" aria-live="polite"></div>
+              <noscript><p class="callout">Réponse B : <span class="hebrew" lang="he" dir="rtl">מֵאֵימָתַי</span> signifie « à partir de quand ». La question porte sur le début du temps de récitation du Chéma du soir.</p></noscript>
+            </section>
+            <section class="demo-panel deepen-panel" id="demo-panel-3" aria-labelledby="demo-tab-3">
+              <p class="panel-kicker">UN REPÈRE POUR LA SUITE</p><h3>Apprendre un réflexe, au-delà de ce texte.</h3><p class="panel-intro">Avant de chercher une réponse, repérez ce que la question demande.</p>
+              <div class="insight-grid"><div class="insight-word"><span class="hebrew" lang="he" dir="rtl">מֵאֵימָתַי</span><span>À partir de quand ?</span></div><div class="insight-text"><strong>Vous cherchez un point de départ.</strong><p>La suite de la Michna commence justement par <span class="hebrew inline-hebrew" lang="he" dir="rtl">מִשָּׁעָה</span> : « à partir du moment où… ».</p></div></div>
+              <p class="demo-takeaway">Lire, traduire, comprendre la question, puis dégager un repère réutilisable : voilà la démarche que nous travaillons ensemble.</p>
+              <a class="text-button" href="https://app.bakibadaf.com" target="_blank" rel="noopener">Poursuivre dans l’application Bakibadaf <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+            </section>
+          </div>
+          <div class="demo-controls" id="demo-controls" hidden><div class="demo-progress-wrap"><span id="demo-counter" aria-live="polite">01 / 04</span><progress id="demo-progress" max="4" value="1" aria-label="Étape de la découverte">1 sur 4</progress></div><div class="demo-navigation"><button class="text-button" id="demo-prev" type="button">← Précédent</button><button class="btn btn-dark" id="demo-next" type="button">Je traduis <span aria-hidden="true">→</span></button><a class="btn btn-dark" id="demo-finish" href="#bilan" hidden>Et moi, où en suis-je ? <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></div>
+          <p class="demo-source">Extrait : <a href="https://torahapp.org/share/book/Mishnah%20Berakhot/r/1:1" target="_blank" rel="noopener">Michna Berakhot 1,1</a> · Ouverture du traité Berakhot</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section profile-section" id="profils" aria-labelledby="profile-title"><div class="container profile-layout">
+      <div class="profile-intro reveal"><p class="eyebrow">02 / VOTRE POINT DE DÉPART</p><h2 id="profile-title">Votre chemin<br>commence <em>ici.</em></h2><p>Vous découvrez la Guemara, vous butez sur certains passages ou vous souhaitez aller plus loin ? L’accompagnement part de là où vous en êtes.</p><p class="subtle-note">Choisissez la situation qui vous ressemble.</p></div>
+      <div class="profile-selector reveal">
+        <div class="profile-tabs" id="profile-tabs" aria-label="Votre situation en Guemara">
+          <button class="profile-tab" id="profile-tab-beginner" type="button" data-profile="beginner" aria-controls="profile-beginner">Je débute</button><button class="profile-tab" id="profile-tab-progress" type="button" data-profile="progress" aria-controls="profile-progress">Je suis bloqué</button><button class="profile-tab" id="profile-tab-autonomy" type="button" data-profile="autonomy" aria-controls="profile-autonomy">Je veux aller plus loin</button>
+        </div>
+        <section class="profile-panel" id="profile-beginner" aria-labelledby="profile-tab-beginner"><span class="profile-symbol" aria-hidden="true">א</span><p class="panel-kicker">POSER DES BASES SOLIDES</p><h3>Votre premier texte,<br>avec les bons repères.</h3><p>Nous avançons ensemble sur la lecture, le vocabulaire et les premières structures. Vous apprenez à aborder le texte sans vous sentir perdu.</p><ul class="check-list"><li>Un rythme adapté à votre niveau</li><li>Des textes abordés pas à pas</li><li>Un entraînement guidé sur Bakibadaf</li></ul><div class="profile-footer"><p>Coaching d’initiation <strong>120 ₪ / heure</strong></p><a class="text-button profile-cta" data-profile="beginner" href="#bilan">Trouver mon point de départ <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></section>
+        <section class="profile-panel" id="profile-progress" aria-labelledby="profile-tab-progress"><span class="profile-symbol" aria-hidden="true">ב</span><p class="panel-kicker">DÉPASSER UN BLOCAGE</p><h3>Comprendre ce qui manque.<br>Puis avancer.</h3><p>Les mots vous freinent ? Le raisonnement vous échappe ? Nous identifions la difficulté et travaillons la compétence qui vous aidera à franchir un palier.</p><ul class="check-list"><li>Un bilan de vos acquis et difficultés</li><li>Un travail ciblé sur vos besoins</li><li>Des retours personnels pour progresser</li></ul><div class="profile-footer"><p>Coaching d’autonomie <strong>150 ₪ / heure</strong></p><a class="text-button profile-cta" data-profile="progress" href="#bilan">Identifier ma prochaine étape <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></section>
+        <section class="profile-panel" id="profile-autonomy" aria-labelledby="profile-tab-autonomy"><span class="profile-symbol" aria-hidden="true">ג</span><p class="panel-kicker">CONSTRUIRE VOTRE AUTONOMIE</p><h3>Des acquis qui vous suivent<br>d’un texte à l’autre.</h3><p>Vous avez déjà des bases. Nous approfondissons les techniques d’étude pour mieux reconnaître les structures, suivre les raisonnements et mobiliser vos acquis.</p><ul class="check-list"><li>Un travail approfondi de la méthode</li><li>Replay et PDF récapitulatif des séances</li><li>Une progression suivie avec le Rav</li></ul><div class="profile-footer"><p>Coaching d’autonomie <strong>150 ₪ / heure</strong></p><a class="text-button profile-cta" data-profile="autonomy" href="#bilan">Faire le point sur mon autonomie <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div></section>
+      </div>
+    </div></section>
+
+    <section class="section bilan-section" id="bilan" aria-labelledby="bilan-title"><div class="container"><div class="bilan-card reveal">
+      <div class="bilan-copy"><p class="eyebrow">VOTRE BILAN PÉDAGOGIQUE OFFERT</p><h2 id="bilan-title">Et vous,<br>où en <em>êtes-vous ?</em></h2><p>Un court texte, vos réponses vocales et un retour personnel du Rav pour repérer vos acquis, comprendre vos difficultés et choisir votre prochaine étape.</p><div class="bilan-tags"><span>Je lis</span><span>Je traduis</span><span>Je comprends</span><span>J’approfondis</span></div><p class="bilan-signature">Avec Rav Yoël Yaacov Laguerre<span>Gratuit · Par WhatsApp · Sans engagement</span></p></div>
+      <div class="bilan-action"><h3>Comment ça se passe ?</h3><ol class="bilan-steps"><li><span>01</span><p><strong>Vous me présentez votre situation.</strong> Votre niveau, vos difficultés et votre objectif.</p></li><li><span>02</span><p><strong>Je vous envoie un court texte.</strong> Il est choisi en fonction de votre niveau.</p></li><li><span>03</span><p><strong>Vous m’envoyez vos réponses en audio.</strong> Lecture, traduction et questions adaptées.</p></li><li><span>04</span><p><strong>Vous recevez mon retour vocal.</strong> Des repères personnels et une orientation vers un parcours Bakibadaf adapté.</p></li></ol>
+        <details class="bilan-details" id="bilan-details"><summary class="btn btn-gold">Commencer mon bilan gratuit <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="bilan-form-wrap"><form id="bilan-form" action="https://wa.me/972528917509" method="GET"><div class="form-field"><label for="b-prenom">Votre prénom <span aria-hidden="true">*</span></label><input id="b-prenom" autocomplete="given-name" required maxlength="100" placeholder="Votre prénom"></div><div class="form-field"><label for="b-niveau">Votre niveau <span aria-hidden="true">*</span></label><select id="b-niveau" required><option value="">Choisissez votre niveau</option><option>Débutant complet</option><option>Quelques bases</option><option>Étude régulière</option><option>Autonomie partielle</option></select></div><div class="form-field"><label for="b-objectif">Votre expérience et votre objectif <span class="optional">(facultatif)</span></label><textarea id="b-objectif" rows="3" maxlength="1000" placeholder="Ce que vous aimeriez mieux comprendre ou réussir…"></textarea></div><p class="form-note" id="bilan-privacy">Votre message est préparé dans WhatsApp. Vous choisissez ensuite de l’envoyer au Rav.</p><button class="btn btn-gold btn-full" type="submit" aria-describedby="bilan-privacy">Continuer sur WhatsApp <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form><noscript><p class="form-note">Pour me transmettre votre situation, <a href="https://wa.me/972528917509?text=Bonjour%20Rav%2C%20je%20souhaite%20faire%20mon%20bilan%20p%C3%A9dagogique%20gratuit.">écrivez-moi directement sur WhatsApp</a>.</p></noscript></div></details><a class="bilan-direct" href="https://wa.me/972528917509?text=Bonjour%20Rav%2C%20je%20souhaite%20faire%20mon%20bilan%20p%C3%A9dagogique%20gratuit." target="_blank" rel="noopener">Ou m’écrire directement sur WhatsApp</a>
+      </div>
+    </div></div></section>
+
+    <section class="section ecosystem-section" id="bakibadaf" aria-labelledby="app-title"><div class="container">
+      <div class="section-heading reveal"><div><p class="eyebrow">03 / UNE ÉTUDE QUI SE PROLONGE</p><h2 id="app-title">Le Rav vous guide.<br><em>Bakibadaf vous accompagne.</em></h2></div><p>Le cours construit vos repères. Entre les séances, l’application vous permet de les travailler à votre rythme, avec des parcours interactifs et des autocorrections.</p></div>
+      <div class="bento-grid">
+        <article class="bento-main reveal"><div class="app-brand"><svg width="30" height="30" viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M20 11c-4-3-9-4-15-3v23c6-1 11 0 15 3 4-3 9-4 15-3V8c-6-1-11 0-15 3ZM20 11v23" stroke="currentColor" stroke-width="1.5"/></svg><span>Bakibadaf</span><span class="app-label">L’APPLICATION</span></div><h3>Retrouver les quatre étapes.<br>Prendre le temps de progresser.</h3><p>Lecture, vocabulaire, compréhension, approfondissement : un fil conducteur pour votre travail personnel.</p><div class="app-method"><span><b>01</b> Je lis</span><span><b>02</b> Je traduis</span><span><b>03</b> Je comprends</span><span><b>04</b> J’approfondis</span></div><a class="btn btn-gold" href="https://app.bakibadaf.com" target="_blank" rel="noopener">Découvrir l’application <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a><span class="app-domain">app.bakibadaf.com</span></article>
+        <article class="bento-small reveal"><span class="card-overline">EN COURS PARTICULIER</span><svg class="bento-icon" width="27" height="24" viewBox="0 0 28 24" fill="none" aria-hidden="true"><path d="M4 12h20M9 7l-5 5 5 5M19 7l5 5-5 5" stroke="currentColor" stroke-width="1.5"/></svg><h3>Un échange,<br>des réponses précises.</h3><p>Sur Zoom, nous étudions ensemble et travaillons les techniques adaptées à vos difficultés.</p></article>
+        <article class="bento-small bento-warm reveal"><span class="card-overline">ENTRE LES SÉANCES</span><svg class="bento-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.5"/></svg><h3>Un entraînement,<br>puis un retour.</h3><p>Vous vous exercez sur Bakibadaf. Au cours suivant, nous reprenons vos difficultés et préparons la suite.</p></article>
+      </div>
+      <p class="ecosystem-footnote">L’objectif : mobiliser progressivement vos acquis dans de nouveaux textes.</p>
+    </div></section>
+
+    <section class="section teacher-section" id="biographie" aria-labelledby="teacher-title"><div class="container teacher-grid">
+      <div class="teacher-portrait reveal"><div class="portrait-frame"><img src="images/rav_yaacov.jpg" alt="Rav Yoël Yaacov Laguerre" width="400" height="480" loading="lazy"></div><p>Rav Yoël Yaacov Laguerre<span>Jérusalem · Enseignant de Guemara</span></p><div class="portrait-seal"><strong>20+</strong><span>années de développement<br>de la méthode</span></div></div>
+      <div class="teacher-copy reveal"><p class="eyebrow">04 / UNE MÉTHODE, UNE RENCONTRE</p><h2 id="teacher-title">« Moi aussi, j’ai cherché<br><em>comment avancer. »</em></h2><p class="teacher-lead">À mes débuts en Guemara, je me sentais seul face à un océan insaisissable. Je voyais une structure logique, sans avoir les repères pour la comprendre.</p><p>Pour en sortir, je suis retourné à la Yéchiva et j’ai développé une méthode pour structurer ma progression. Aujourd’hui, je transmets ces repères à ceux qui souhaitent apprendre à étudier par eux-mêmes.</p><p>Formé pendant 10 années auprès des plus grands Maîtres du Talmud : Rav Messod 'Hamou, Rav Chlomo Frech, Rav Reouven O'hana, Rav Yossef Bentata, Rav Smadja.</p><details class="teacher-details"><summary>Mon parcours et la naissance de Bakibadaf <span aria-hidden="true">+</span></summary><div><p>Enseignant de Guemara depuis 2007 — en Yéchiva, en Collel, puis en ligne. Fondateur du site <strong>bakibadaf.com</strong> en 2019 (70 élèves par jour pendant le confinement), puis de l’application <strong><a href="https://app.bakibadaf.com" target="_blank" rel="noopener">app.bakibadaf.com</a></strong> en 2027. Plus de 20 ans de développement de la méthode. Aujourd’hui, l’application Bakibadaf prolonge cet enseignement avec des parcours interactifs.</p><p>Basé à Jérusalem. Cours particuliers Zoom pour francophones du monde entier.</p></div></details><a class="text-button" href="#formulaire">Faisons connaissance <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+    </div></section>
+
+    <section class="section recommendations-section" id="recommandations" aria-labelledby="recommendations-title"><div class="container"><div class="center-heading reveal"><p class="eyebrow">LA CONFIANCE DES RABBANIM</p><h2 id="recommendations-title">Ils recommandent <em>la méthode.</em></h2><p>Des Rabbanim qui ont analysé mon enseignement de près.</p></div><div class="recommendations-grid">
+      <figure class="recommendation reveal"><blockquote>« Je conseille vivement de suivre sa méthode, car c'est une révolution dans l'étude. »</blockquote><figcaption><img src="images/rav_morali.png" alt="" width="52" height="52" loading="lazy"><span>Rav Michaël Morali</span></figcaption></figure>
+      <figure class="recommendation reveal"><blockquote>« L'étude de la Guemara devient accessible à tout le monde. »</blockquote><figcaption><img src="images/rav_benchetrit.png" alt="" width="52" height="52" loading="lazy"><span>Rav Ye'hia Benchetrit</span></figcaption></figure>
+      <figure class="recommendation reveal"><blockquote>« J'ai personnellement apprécié la pédagogie. »</blockquote><figcaption><img src="images/rav_bentata.png" alt="" width="52" height="52" loading="lazy"><span>Rav Yossef Bentata</span></figcaption></figure>
+      <figure class="recommendation reveal"><blockquote>« Suivez son enseignement pour vous initier. »</blockquote><figcaption><img src="images/rav_hamou.png" alt="" width="52" height="52" loading="lazy"><span>Rav Messod Hamou <em>zatsal</em></span></figcaption></figure>
+    </div></div></section>
+
+    <section class="section testimonials-section" id="temoignages" aria-labelledby="testimonials-title"><div class="container"><div class="section-heading reveal"><div><p class="eyebrow">LEURS MOTS, LEUR PARCOURS</p><h2 id="testimonials-title">Le plaisir de sentir<br><em>que l’on avance.</em></h2></div><p>Chaque parcours est personnel. Voici comment des élèves racontent leur expérience de l’étude.</p></div><div class="testimonials-grid">
+      <figure class="testimonial testimonial-featured reveal"><span class="quote-mark" aria-hidden="true">“</span><blockquote><p>Malgré le nombre d'années, mon niveau était sensiblement le même depuis plusieurs années. Dès les premiers cours, j'ai noté des progrès. En quatre mois j'ai fait des progrès que je n'ai pas faits en cinq ans.</p></blockquote><figcaption><span class="student-avatar" aria-hidden="true">D</span><span>Dan H.<small>Élève de la méthode</small></span></figcaption></figure>
+      <figure class="testimonial reveal"><blockquote><p>La Guemara était une montagne infranchissable qui est devenue accessible avec Rav Yaacov Laguerre.</p></blockquote><figcaption><span class="student-avatar" aria-hidden="true">G</span><span>Gabriel</span></figcaption></figure>
+      <figure class="testimonial reveal"><blockquote><p>J'arrive à lire, traduire et comprendre les Rachis qui me semblaient inaccessibles.</p></blockquote><figcaption><span class="student-avatar" aria-hidden="true">I</span><span>Israël M.</span></figcaption></figure>
+    </div><details class="more-testimonials"><summary>Lire d’autres témoignages <span aria-hidden="true">+</span></summary><div class="more-testimonials-grid"><figure class="testimonial"><blockquote><p>Je peux vous garantir que je suis sur la voie de l'autonomie complète avec cette méthode.</p></blockquote><figcaption>Émile B.</figcaption></figure><figure class="testimonial"><blockquote><p>Enfin une méthode efficace. J'ai suivi beaucoup de cours, mais la méthode de Rabbi Yoël Yaacov Laguerre est la plus aboutie. Des cours en direct, un cahier de l'élève, des QCM, on s'investit et on voit sa propre progression. Du jamais vu.</p></blockquote><figcaption>David Abeasis</figcaption></figure><figure class="testimonial"><blockquote><p>Je n'aurais jamais pu me lancer dans l'étude de la Guemara sans vous et sans cette formation. Maintenant, j'arrive bien mieux à comprendre et à mémoriser chaque partie de l'étude.</p></blockquote><figcaption>Nathan Arditti</figcaption></figure></div></details></div></section>
+
+    <section class="section pricing-section" id="tarifs" aria-labelledby="pricing-title"><div class="container"><div class="center-heading reveal"><p class="eyebrow">05 / UN ACCOMPAGNEMENT PERSONNEL</p><h2 id="pricing-title">Deux formules.<br>Le même cap : <em>votre autonomie.</em></h2><p>Des cours particuliers d’une heure sur Zoom.<br>Une séance d’essai gratuite pour faire connaissance.</p></div><div class="pricing-grid">
+      <article class="price-card reveal"><span class="card-overline">POUR CONSTRUIRE LES BASES</span><h3>Coaching d’initiation</h3><p>Un cadre rassurant pour aborder vos premiers textes et prendre de bons repères.</p><div class="price"><strong>120</strong><span><b>₪</b> / heure</span></div><ul class="check-list"><li>Cours particulier Zoom, 1 heure</li><li>Initiation progressive aux fondamentaux</li><li>Travail accompagné sur Bakibadaf</li><li>Adapté à votre niveau</li><li>Séance d’essai gratuite</li></ul><a class="btn btn-outline btn-full" href="#formulaire" data-offer="Coaching d’initiation — 120 ₪ / heure">Réserver mon essai gratuit <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article>
+      <article class="price-card price-featured reveal"><span class="price-badge">ACCOMPAGNEMENT COMPLET</span><span class="card-overline">POUR ALLER PLUS LOIN</span><h3>Coaching d’autonomie</h3><p>Un travail approfondi de la méthode, avec des supports et un suivi de votre progression.</p><div class="price"><strong>150</strong><span><b>₪</b> / heure</span></div><ul class="check-list"><li>Cours particulier Zoom, 1 heure</li><li>Formation approfondie à l’étude autonome</li><li>Travail ciblé sur Bakibadaf</li><li>Replay enregistré de la séance</li><li>PDF récapitulatif de la leçon</li><li>Suivi personnalisé de la progression</li><li>Séance d’essai gratuite</li></ul><a class="btn btn-gold btn-full" href="#formulaire" data-offer="Coaching d’autonomie — 150 ₪ / heure">Réserver mon essai gratuit <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></article>
+    </div><p class="pricing-note">Facturation à la séance, sans engagement. Paiement par virement bancaire ou PayPal.</p></div></section>
+
+    <section class="section faq-section" id="questions" aria-labelledby="faq-title"><div class="container faq-grid"><div class="reveal"><p class="eyebrow">AVANT DE COMMENCER</p><h2 id="faq-title">Vos questions,<br><em>tout simplement.</em></h2><p>Une question plus personnelle ?<br><a class="text-button" href="https://wa.me/972528917509" target="_blank" rel="noopener">Écrivez-moi <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div><div class="faq-list reveal">
+      <details><summary>Je suis débutant. Est-ce pour moi ?<span aria-hidden="true">+</span></summary><p>Oui. Le coaching d’initiation part de votre niveau et construit progressivement les bases de lecture, de vocabulaire et de compréhension. Le bilan permet de choisir un point de départ adapté.</p></details>
+      <details><summary>Comment se déroule le bilan gratuit ?<span aria-hidden="true">+</span></summary><p>Vous me présentez votre situation sur WhatsApp. Je vous envoie ensuite un court texte adapté. Vous me retournez vos réponses vocales et je vous adresse un retour audio personnel, avec une orientation pour la suite de votre étude.</p></details>
+      <details><summary>Quelle différence entre le bilan et la séance d’essai ?<span aria-hidden="true">+</span></summary><p>Le bilan est un échange sur WhatsApp pour faire le point sur vos acquis et vos difficultés. La séance d’essai est une rencontre en cours particulier pour découvrir concrètement l’accompagnement. Les deux sont gratuits et sans engagement.</p></details>
+      <details><summary>Quelle place a l’application Bakibadaf ?<span aria-hidden="true">+</span></summary><p>Bakibadaf prolonge l’enseignement du Rav entre les cours : parcours interactifs, exercices et autocorrections. Vous travaillez à votre rythme, puis nous reprenons ensemble vos difficultés lors des séances.</p></details>
+      <details><summary>Dois-je m’engager pour plusieurs cours ?<span aria-hidden="true">+</span></summary><p>La facturation se fait à la séance, sans engagement. Nous déterminons ensemble un rythme adapté à vos disponibilités et à vos objectifs.</p></details>
+      <details><summary>Comment suivre les cours depuis l’étranger ?<span aria-hidden="true">+</span></summary><p>Les cours ont lieu en français, en individuel sur Zoom. Basé à Jérusalem, j’accompagne des francophones du monde entier. Nous convenons ensemble d’un horaire adapté.</p></details>
+    </div></div></section>
+
+    <section class="section contact-section" id="formulaire" aria-labelledby="contact-title"><div class="container contact-grid"><div class="contact-copy reveal"><p class="eyebrow">VOTRE PROCHAINE ÉTAPE</p><h2 id="contact-title">Et si l’on ouvrait<br>la Guemara <em>ensemble ?</em></h2><p>Réservez une séance d’essai gratuite. Présentez-moi votre situation en quelques mots : je vous réponds dans les 24 heures.</p><div class="contact-teacher"><img src="images/rav_yaacov.jpg" alt="" width="60" height="60" loading="lazy"><p>Rav Yoël Yaacov Laguerre<span>Un échange personnel, dès le premier contact.</span></p></div><p class="contact-direct">Vous préférez WhatsApp ?<br><a href="https://wa.me/972528917509" target="_blank" rel="noopener">Écrivez-moi directement <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></p></div><form class="contact-form reveal" action="https://formspree.io/f/xaewdpge" method="POST" id="contact-form"><input type="hidden" name="_next" value="https://autonomeenguemara.fr/merci.html"><input type="hidden" name="profil" id="contact-profile" value=""><input type="hidden" name="formule" id="contact-offer" value=""><div class="form-field"><label for="nom">Prénom et nom <span aria-hidden="true">*</span></label><input type="text" name="nom" id="nom" autocomplete="name" placeholder="Votre prénom et nom" maxlength="150" required></div><div class="form-field"><label for="email">Email <span aria-hidden="true">*</span></label><input type="email" name="email" id="email" autocomplete="email" placeholder="votre@email.com" maxlength="254" required></div><div class="form-field"><label for="niveau">Votre niveau en Guemara <span aria-hidden="true">*</span></label><select name="niveau" id="niveau" required><option value="" disabled selected>Sélectionnez votre niveau</option><option value="debutant">Débutant complet</option><option value="vocabulaire">J’ai du mal avec le vocabulaire</option><option value="raisonnements">Je connais les mots mais les raisonnements m’échappent</option><option value="autonomie">Je souhaite apprendre à avancer par moi-même</option><option value="bases-autonomie">J’ai des bases et je veux gagner en autonomie</option></select></div><div class="form-field"><label for="objectif">Votre objectif <span class="optional">(facultatif)</span></label><textarea name="objectif" id="objectif" rows="3" maxlength="2000" placeholder="Ce que vous aimeriez travailler ensemble…"></textarea></div><p class="form-note">Les champs marqués d’un * sont nécessaires pour vous recontacter. Votre demande est transmise au Rav via Formspree.</p><button class="btn btn-dark btn-full" type="submit">Demander ma séance d’essai <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button><p class="form-reassurance">Séance d’essai gratuite · Sans engagement</p><div id="contact-feedback" role="status" aria-live="polite"></div></form></div></section>
+  </main>
+  <footer class="site-footer"><div class="container"><div class="footer-top"><a class="brand footer-brand" href="#accueil"><span>Autonome<span class="brand-sub">EN GUEMARA</span></span></a><p>Un Rav. Une méthode. Une application.<br>Et le plaisir d’avancer dans l’étude.</p><a class="footer-app" href="https://app.bakibadaf.com" target="_blank" rel="noopener">Ouvrir Bakibadaf <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div><div class="footer-bottom"><p>© 2026 Yoël Yaacov Laguerre</p><nav aria-label="Réseaux sociaux"><a href="https://www.youtube.com/@bakibadaf" target="_blank" rel="noopener">YouTube</a><a href="https://www.facebook.com/bakibadaf" target="_blank" rel="noopener">Facebook</a><a href="https://www.instagram.com/bakibadaf" target="_blank" rel="noopener">Instagram</a><a href="https://www.tiktok.com/@bakibadaf" target="_blank" rel="noopener">TikTok</a></nav><a href="#accueil">Retour en haut ↑</a></div></div></footer>
+  <div class="mobile-cta" id="mobile-cta" hidden><div><strong>Votre prochain pas ?</strong><span>Un bilan avec le Rav.</span></div><a class="btn btn-dark btn-small" href="#bilan">Mon bilan gratuit <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18 18 6M6 6h12v12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
+</body>
 </html>
