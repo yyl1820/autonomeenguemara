@@ -1,0 +1,59 @@
+/* Présentations : un aperçu court avant la découverte interactive. */
+.presentation-section{padding:58px 0 14px}
+.presentation-layout{display:grid;grid-template-columns:.85fr 1.15fr;align-items:center;gap:64px}
+.presentation-intro{padding-right:8px}
+.presentation-intro .eyebrow{color:var(--gold-deep)}
+.presentation-intro h2{font-size:clamp(2.1rem,3.2vw,2.7rem)}
+.presentation-intro>p:not(.eyebrow){margin-top:23px;color:var(--muted);font-size:.87rem;line-height:1.85;max-width:430px}
+.presentation-intro>.btn{margin-top:25px;min-height:48px;font-size:.77rem;gap:24px}
+.presentation-intro>p.presentation-context{font-size:.7rem;line-height:1.7;margin-top:20px;max-width:370px}
+.presentation-context a{font-weight:600;color:var(--ink)}
+.presentation-featured{border-color:var(--line);box-shadow:0 15px 45px #0b13280a}
+.presentation-featured .video-card-copy{padding:19px 25px 14px;background:var(--white)}
+.presentation-featured .video-category{margin-bottom:5px;color:var(--gold-deep)}
+.presentation-featured h3{font-size:1.35rem}
+.presentation-featured .video-card-actions{margin-top:15px;padding-top:4px;border-color:var(--line)}
+.presentation-featured .video-play{box-shadow:0 0 0 6px #e7c68c26,0 4px 20px #0b132840}
+.presentation-more{margin-top:28px}
+.presentation-more>summary{background:transparent;border-color:var(--line);color:var(--ink)}
+.presentation-more>summary:hover{background:var(--soft)}
+.presentation-more>summary>.presentation-summary-time{display:block;width:auto;height:auto;margin-left:auto;font-size:.69rem;line-height:1.5;color:var(--muted);white-space:nowrap}
+.presentation-more[open]>summary>.presentation-summary-time{transform:none}
+.presentation-secondary{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:0;margin-top:22px}
+.presentation-secondary .video-card-copy{padding:26px 34px}
+.presentation-secondary .video-card-actions{margin-top:8px}
+.presentation-secondary .video-category{color:var(--gold-deep)}
+.presentation-secondary .video-watch-label{right:108px}
+.presentation-secondary h3{font-size:1.7rem;line-height:1.4}
+@media(max-width:1000px){
+  .presentation-layout{gap:32px;grid-template-columns:.9fr 1.1fr}
+  .presentation-intro{padding-right:0}
+  .presentation-intro h2{font-size:2.2rem}
+  .presentation-secondary h3{font-size:1.45rem}
+  .presentation-secondary .video-card-copy{padding:22px 26px}
+}
+@media(max-width:760px){
+  .presentation-section{padding-top:44px;padding-bottom:0}
+  .presentation-layout{grid-template-columns:minmax(0,1fr);gap:27px}
+  .presentation-intro h2{font-size:2.05rem}
+  .presentation-intro h2 br{display:none}
+  .presentation-intro>p:not(.eyebrow){font-size:.82rem;max-width:100%;margin-top:18px}
+  .presentation-intro>p.presentation-context{font-size:.69rem;max-width:100%;margin-top:17px}
+  .presentation-intro>.btn{font-size:.74rem;margin-top:20px}
+  .presentation-featured .video-card-copy{padding:18px 21px 12px}
+  .presentation-featured .video-category{font-size:.57rem}
+  .presentation-featured h3{font-size:1.3rem}
+  .presentation-more>summary{flex-wrap:wrap;column-gap:10px;row-gap:3px}
+  .presentation-more>summary>.presentation-summary-time{font-size:.63rem}
+  .presentation-secondary{grid-template-columns:minmax(0,1fr);margin-top:18px}
+  .presentation-secondary .video-card-copy{padding:22px 22px 16px}
+  .presentation-secondary h3{font-size:1.45rem}
+  .presentation-secondary .video-watch-label{right:102px}
+}
+@media(max-width:359px){
+  .presentation-more>summary>.presentation-summary-time{order:3;flex-basis:100%;margin-left:0}
+  .presentation-more>summary>span[aria-hidden]{margin-left:auto}
+}
+@media print{
+  .presentation-section{display:none}
+}

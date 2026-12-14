@@ -1,27 +1,27 @@
 /* Vidéos d’élèves et de Rabbanim — lecture à la demande, sans lecteur au chargement. */
 .student-videos-section{padding-top:66px;border-top:1px solid var(--line)}
 .video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
-.video-card{min-width:0;display:flex;flex-direction:column;background:var(--white);border:1px solid #dce0d6;border-radius:18px;box-shadow:0 12px 30px #142d3806;overflow:hidden;scroll-margin-top:105px}
+.video-card{min-width:0;display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);border-radius:18px;box-shadow:0 12px 30px #0b132806;overflow:hidden;scroll-margin-top:105px}
 .video-player{position:relative;aspect-ratio:16/9;min-height:200px;width:100%;background:var(--navy-deep);isolation:isolate}
 .video-launch{position:absolute;inset:0;display:block;color:#fffaf1;text-decoration:none;overflow:hidden}
 .video-launch img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease,opacity .25s ease;opacity:.96}
 .video-card--student .video-launch img{object-fit:contain}
-.video-launch::after{content:"";position:absolute;inset:35% 0 0;z-index:1;background:linear-gradient(transparent,rgba(5,16,24,.82));pointer-events:none}
+.video-launch::after{content:"";position:absolute;inset:35% 0 0;z-index:1;background:linear-gradient(transparent,rgba(6,10,22,.82));pointer-events:none}
 .video-launch:hover img{transform:scale(1.025);opacity:1}
 .video-launch:focus-visible{outline:3px solid var(--gold);outline-offset:-6px}
 .video-play{position:absolute;left:22px;bottom:19px;z-index:2;display:grid;place-items:center;width:48px;height:48px;border:1px solid #f7e8cb85;border-radius:50%;color:var(--navy-deep);background:var(--gold);box-shadow:0 3px 20px #0002;transition:background .2s ease,transform .2s ease}
 .video-play svg{margin-left:1px}
 .video-launch:hover .video-play{background:#f2d8a9;transform:scale(1.06)}
 .video-watch-label{position:absolute;z-index:2;left:83px;right:72px;bottom:31px;font-size:.75rem;font-weight:500;line-height:1.5;text-shadow:0 1px 4px #000}
-.video-duration{position:absolute;z-index:2;right:19px;bottom:30px;background:#10232ec9;color:#fffdf8;font-variant-numeric:tabular-nums;border:1px solid #ffffff30;border-radius:4px;padding:2px 6px;font-size:.65rem;line-height:1.6}
+.video-duration{position:absolute;z-index:2;right:19px;bottom:30px;background:#0b1328d9;color:#fffdf8;font-variant-numeric:tabular-nums;border:1px solid #ffffff30;border-radius:4px;padding:2px 6px;font-size:.65rem;line-height:1.6}
 .video-player iframe{position:absolute;inset:0;display:block;width:100%;height:100%;min-height:200px;border:0;background:var(--navy-deep)}
 .video-card-copy{display:flex;flex-direction:column;flex:1;padding:25px 28px 20px}
-.video-category{color:#6e765f;font-size:.59rem;line-height:1.7;font-weight:600;letter-spacing:.1em;margin-bottom:10px}
+.video-category{color:var(--burgundy);font-size:.59rem;line-height:1.7;font-weight:600;letter-spacing:.1em;margin-bottom:10px}
 .video-card h3{font-family:var(--font-display);font-size:1.65rem;font-weight:500;letter-spacing:-.03em;line-height:1.3}
 .video-description{color:var(--muted);font-size:.8rem;line-height:1.8;margin-top:12px;margin-bottom:13px}
-.video-date{font-size:.65rem;line-height:1.6;color:#72796e;margin-top:0;margin-bottom:10px}
-.video-card-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;column-gap:18px;row-gap:2px;margin-top:auto;padding-top:10px;border-top:1px solid #e6e7df}
-.video-external{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-size:.75rem;font-weight:500;text-decoration:none;color:#516568}
+.video-date{font-size:.65rem;line-height:1.6;color:var(--muted);margin-top:0;margin-bottom:10px}
+.video-card-actions{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;column-gap:18px;row-gap:2px;margin-top:auto;padding-top:10px;border-top:1px solid var(--line)}
+.video-external{display:inline-flex;align-items:center;gap:9px;min-height:44px;font-size:.75rem;font-weight:500;text-decoration:none;color:var(--navy)}
 .video-external:hover{text-decoration:underline}
 .video-external .arrow-icon{width:13px;height:13px}
 .video-close{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:44px;border:0;background:transparent;padding:7px 0;font-size:.75rem;color:var(--ink)}
@@ -30,13 +30,13 @@
 .video-status{font-size:.71rem;color:var(--muted);line-height:1.6;margin-top:8px}
 .video-status:empty{display:none}
 .video-more,.written-recommendations{margin-top:24px}
-.video-more>summary,.written-recommendations>summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:54px;list-style:none;cursor:pointer;padding:15px 20px;border:1px solid #dce0d5;border-radius:9px;color:#455e5d;background:#f1f2eb;font-size:.77rem;line-height:1.6;font-weight:500;transition:background .2s ease}
+.video-more>summary,.written-recommendations>summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:54px;list-style:none;cursor:pointer;padding:15px 20px;border:1px solid var(--line);border-radius:9px;color:var(--navy);background:var(--paper);font-size:.77rem;line-height:1.6;font-weight:500;transition:background .2s ease}
 .video-more>summary::-webkit-details-marker,.written-recommendations>summary::-webkit-details-marker{display:none}
-.video-more>summary:hover,.written-recommendations>summary:hover{background:#e9eee2}
+.video-more>summary:hover,.written-recommendations>summary:hover{background:var(--cream)}
 .video-more>summary>span,.written-recommendations>summary>span{flex-shrink:0;display:grid;place-items:center;width:24px;height:24px;font-size:1.35rem;font-weight:400;transition:transform .2s ease}
 .video-more[open]>summary>span,.written-recommendations[open]>summary>span{transform:rotate(45deg)}
 .video-more>.video-grid{padding-top:24px}
-.video-section-note{color:#6a756d;font-size:.68rem;line-height:1.7;text-align:center;margin:20px auto 0;max-width:700px}
+.video-section-note{color:var(--muted);font-size:.68rem;line-height:1.7;text-align:center;margin:20px auto 0;max-width:700px}
 .rabbi-videos-section{border-top:1px solid var(--line);padding-bottom:50px}
 .rabbi-videos-section .center-heading{max-width:720px}
 .rabbi-videos-section .center-heading h2{font-size:clamp(2rem,3.5vw,2.8rem)}
