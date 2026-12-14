@@ -57,6 +57,44 @@
     iframe.focus({ preventScroll: true });
   }
 
+  function initMoreVideos() {
+    document.querySelectorAll('button[data-more-videos]').forEach(button => {
+      const target = document.getElementById(button.dataset.moreVideos || '');
+      const label = button.querySelector('[data-more-label]');
+      const icon = button.querySelector('[data-more-icon]');
+      const openLabel = (button.dataset.moreOpenLabel || '').trim();
+      const closeLabel = (button.dataset.moreCloseLabel || '').trim();
+      if (!target || target.tagName !== 'DETAILS' || !target.classList.contains('video-more') || !label || !icon || !openLabel || !closeLabel) return;
+      const summary = target.querySelector(':scope > summary');
+      const summaryLabel = summary && summary.querySelector('[data-more-summary-label]');
+      if (!summaryLabel) return;
+
+      button.type = 'button';
+      button.setAttribute('aria-controls', target.id);
+      icon.setAttribute('aria-hidden', 'true');
+      const sync = () => {
+        const expanded = target.open;
+        const text = expanded ? closeLabel : openLabel;
+        button.setAttribute('aria-expanded', String(expanded));
+        label.textContent = text;
+        icon.textContent = expanded ? '−' : '+';
+        summaryLabel.textContent = text;
+      };
+      button.addEventListener('click', () => {
+        target.open = !target.open;
+        sync();
+        if (target.open) {
+          const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+          target.scrollIntoView({ block: 'start', behavior: reducedMotion ? 'auto' : 'smooth' });
+        }
+      });
+      target.addEventListener('toggle', sync);
+      sync();
+      // Without this enhancement, the native summary remains the local control.
+      button.hidden = false;
+    });
+  }
+
   function init() {
     const players = [...document.querySelectorAll('.video-card .video-player[data-video-id]')];
     players.forEach((player, index) => {
@@ -107,6 +145,7 @@
         if (!details.open && active && details.contains(active.player)) closePlayer(active);
       });
     });
+    initMoreVideos();
   }
 
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init, { once: true });

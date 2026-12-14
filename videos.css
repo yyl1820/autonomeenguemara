@@ -33,9 +33,17 @@
 .video-more>summary,.written-recommendations>summary{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:54px;list-style:none;cursor:pointer;padding:15px 20px;border:1px solid var(--line);border-radius:9px;color:var(--navy);background:var(--paper);font-size:.77rem;line-height:1.6;font-weight:500;transition:background .2s ease}
 .video-more>summary::-webkit-details-marker,.written-recommendations>summary::-webkit-details-marker{display:none}
 .video-more>summary:hover,.written-recommendations>summary:hover{background:var(--cream)}
-.video-more>summary>span,.written-recommendations>summary>span{flex-shrink:0;display:grid;place-items:center;width:24px;height:24px;font-size:1.35rem;font-weight:400;transition:transform .2s ease}
-.video-more[open]>summary>span,.written-recommendations[open]>summary>span{transform:rotate(45deg)}
+.video-more>summary>span[aria-hidden],.written-recommendations>summary>span[aria-hidden]{flex-shrink:0;display:grid;place-items:center;width:24px;height:24px;font-size:1.35rem;font-weight:400;transition:transform .2s ease}
+.video-more[open]>summary>span[aria-hidden],.written-recommendations[open]>summary>span[aria-hidden]{transform:rotate(45deg)}
 .video-more>.video-grid{padding-top:24px}
+.video-heading-aside>p{color:var(--muted);max-width:440px;padding-bottom:3px}
+.video-heading-aside>.video-more-button{margin-top:20px}
+.video-more-button{min-height:48px;padding:12px 20px;gap:20px;border-color:var(--gold-deep);background:var(--white);color:var(--navy);font-size:.77rem;flex-shrink:0}
+.video-more-button:hover{background:var(--gold-soft)}
+.video-more-button [data-more-icon]{font-size:1.25rem;line-height:1;font-weight:400}
+.video-recommendations-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;margin-bottom:44px}
+.video-recommendations-heading>.center-heading{max-width:760px;margin:0;text-align:left}
+#student-more-videos,#rabbi-more-videos{scroll-margin-top:105px}
 .video-section-note{color:var(--muted);font-size:.68rem;line-height:1.7;text-align:center;margin:20px auto 0;max-width:700px}
 .rabbi-videos-section{border-top:1px solid var(--line);padding-bottom:50px}
 .rabbi-videos-section .center-heading{max-width:720px}
@@ -60,6 +68,10 @@ body:has(.video-card.is-playing) .mobile-cta{display:none!important}
 }
 @media(max-width:720px){
   .student-videos-section{padding-top:46px}
+  .video-heading-aside>p{font-size:.84rem}
+  .video-recommendations-heading{display:block;margin-bottom:31px}
+  .video-recommendations-heading>.video-more-button{margin-top:22px}
+  .video-more-button{font-size:.73rem;gap:16px;padding-inline:18px}
   .video-grid,.video-grid--three{grid-template-columns:minmax(0,1fr);gap:20px}
   .video-card,.video-grid--three .video-card{border-radius:14px}
   .video-card-copy,.video-grid--three .video-card-copy{padding:22px 22px 16px}
