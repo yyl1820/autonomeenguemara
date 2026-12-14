@@ -5,6 +5,13 @@
   const validVideoId = /^[A-Za-z0-9_-]{11}$/;
   let active = null;
 
+  function readStartSeconds(raw) {
+    // Only whole seconds, up to one day; never insert raw attribute text in a URL.
+    if (typeof raw !== 'string' || !/^\d{1,5}$/.test(raw)) return 0;
+    const seconds = Number(raw);
+    return Number.isSafeInteger(seconds) && seconds >= 0 && seconds <= 86400 ? seconds : 0;
+  }
+
   function closePlayer(state, restoreFocus = false) {
     if (!state || !state.iframe) return;
     state.iframe.remove();
@@ -34,7 +41,8 @@
     iframe.referrerPolicy = 'strict-origin-when-cross-origin';
     iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
     iframe.allowFullscreen = true;
-    iframe.src = `https://www.youtube-nocookie.com/embed/${state.id}?autoplay=1&rel=0&playsinline=1`;
+    const start = state.start > 0 ? `&start=${state.start}` : '';
+    iframe.src = `https://www.youtube-nocookie.com/embed/${state.id}?autoplay=1&rel=0&playsinline=1${start}`;
 
     iframe.addEventListener('load', () => {
       // The frame is opaque: loading it does not prove successful video playback.
@@ -105,6 +113,7 @@
       if (!validVideoId.test(id) || !launch || !card) return;
 
       const title = (player.dataset.videoTitle || '').trim() || 'Témoignage — Autonome en Guemara';
+      const start = readStartSeconds(player.dataset.videoStart);
       const close = card.querySelector('.video-close');
       const status = card.querySelector('.video-status');
       if (!player.id) {
@@ -112,7 +121,7 @@
         while (document.getElementById(candidate)) candidate += '-video';
         player.id = candidate;
       }
-      const state = { id, title, player, card, launch, close, status, iframe: null };
+      const state = { id, title, start, player, card, launch, close, status, iframe: null };
       launch.setAttribute('role', 'button');
       launch.setAttribute('aria-controls', player.id);
       if (status) {
