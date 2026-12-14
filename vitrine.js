@@ -5,13 +5,146 @@
   const $ = (selector, scope = document) => scope.querySelector(selector);
   const $$ = (selector, scope = document) => [...scope.querySelectorAll(selector)];
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const language = (document.documentElement.lang || 'fr').toLowerCase().split(/[-_]/)[0];
+  const dictionaries = {
+    fr: {
+      demo: {
+        previous: 'Précédent', next: 'Suivant',
+        progress: (step, total) => `${step} sur ${total}`,
+        step: (step, total, label) => `Étape ${step} sur ${total} : ${label}`
+      },
+      translation: { show: 'Voir la traduction complète', hide: 'Masquer la traduction' },
+      quiz: {
+        correct: 'Exact. ', hint: 'Regardez le premier mot : ', retry: 'Réessayer',
+        explanation: ' signifie « à partir de quand ». La question porte sur le moment où commence le temps de récitation du Chéma du soir.',
+        correction: ', « à partir de quand ». Il introduit une question sur le début d’une période. Essayez à nouveau.'
+      },
+      profiles: {
+        beginner: 'Je débute', progress: 'J’étudie, mais je rencontre des difficultés', autonomy: 'Je souhaite devenir autonome'
+      },
+      whatsapp: {
+        greeting: 'Bonjour Rav, je souhaite bénéficier du bilan pédagogique gratuit.',
+        firstName: 'Prénom', level: 'Niveau', objective: 'Expérience, difficultés et objectif', separator: ' : '
+      },
+      validation: {
+        firstName: 'Indiquez votre prénom.', name: 'Indiquez votre prénom et votre nom.',
+        email: 'Indiquez votre adresse email.', emailInvalid: 'Indiquez une adresse email valide.',
+        level: 'Sélectionnez votre niveau actuel.', answer: 'Choisissez une réponse.',
+        required: 'Remplissez ce champ.', invalid: 'Vérifiez ce champ.',
+        maxLength: limit => `Limitez votre réponse à ${limit} caractères.`
+      },
+      navigation: { open: 'Ouvrir le menu', close: 'Fermer le menu' }
+    },
+    he: {
+      demo: {
+        previous: 'הקודם', next: 'הבא',
+        progress: (step, total) => `${step} מתוך ${total}`,
+        step: (step, total, label) => `שלב ${step} מתוך ${total}: ${label}`
+      },
+      translation: { show: 'הצגת התרגום המלא', hide: 'הסתרת התרגום' },
+      quiz: {
+        correct: 'נכון. ', hint: 'חזרו אל המילה הראשונה: ', retry: 'ניסיון נוסף',
+        explanation: ' פירושה ״ממתי״. השאלה עוסקת בתחילת זמן קריאת שמע של ערבית.',
+        correction: ', שפירושה ״ממתי״. היא מציגה שאלה על תחילתו של זמן מסוים. נסו שוב.'
+      },
+      profiles: {
+        beginner: 'אני מתחיל', progress: 'אני לומד, אבל נתקל בקשיים', autonomy: 'אני רוצה ללמוד באופן עצמאי'
+      },
+      whatsapp: {
+        greeting: 'שלום הרב, אשמח לקבל מיפוי לימודי חינם.',
+        firstName: 'שם פרטי', level: 'רמת הלימוד', objective: 'ניסיון, קשיים ומטרות', separator: ': '
+      },
+      validation: {
+        firstName: 'נא להזין שם פרטי.', name: 'נא להזין שם פרטי ושם משפחה.',
+        email: 'נא להזין כתובת דוא״ל.', emailInvalid: 'נא להזין כתובת דוא״ל תקינה.',
+        level: 'נא לבחור את רמת הלימוד הנוכחית.', answer: 'נא לבחור תשובה.',
+        required: 'נא למלא שדה זה.', invalid: 'נא לבדוק את הערך בשדה זה.',
+        maxLength: limit => `ניתן להזין עד ${limit} תווים.`
+      },
+      navigation: { open: 'פתיחת התפריט', close: 'סגירת התפריט' }
+    },
+    en: {
+      demo: {
+        previous: 'Previous', next: 'Next',
+        progress: (step, total) => `${step} of ${total}`,
+        step: (step, total, label) => `Step ${step} of ${total}: ${label}`
+      },
+      translation: { show: 'Show the full translation', hide: 'Hide the translation' },
+      quiz: {
+        correct: 'Correct. ', hint: 'Look at the first word: ', retry: 'Try again',
+        explanation: ' means “from when.” The question asks when the time for reciting the evening Shema begins.',
+        correction: ', “from when.” It introduces a question about the beginning of a time period. Try again.'
+      },
+      profiles: {
+        beginner: 'I am a beginner', progress: 'I study, but I encounter difficulties', autonomy: 'I want to study independently'
+      },
+      whatsapp: {
+        greeting: 'Hello Rav, I would like to request the free learning assessment.',
+        firstName: 'First name', level: 'Current level', objective: 'Experience, difficulties and goals', separator: ': '
+      },
+      validation: {
+        firstName: 'Enter your first name.', name: 'Enter your first and last name.',
+        email: 'Enter your email address.', emailInvalid: 'Enter a valid email address.',
+        level: 'Select your current level.', answer: 'Choose an answer.',
+        required: 'Fill in this field.', invalid: 'Please check this field.',
+        maxLength: limit => `Use no more than ${limit} characters.`
+      },
+      navigation: { open: 'Open the menu', close: 'Close the menu' }
+    }
+  };
+  const text = Object.prototype.hasOwnProperty.call(dictionaries, language) ? dictionaries[language] : dictionaries.fr;
+  const isRTL = element => window.getComputedStyle(element).direction === 'rtl';
 
   const onMediaChange = (query, callback) => {
     if (query.addEventListener) query.addEventListener('change', callback);
     else if (query.addListener) query.addListener(callback);
   };
 
-  /* A single keyboard model for the French, left-to-right tab labels. */
+  function initFormValidation() {
+    $$('#comprehension-form, #bilan-form, #contact-form').forEach(form => {
+      const controls = $$('input:not([type="hidden"]), select, textarea', form).filter(control => control.willValidate);
+
+      function validate(control) {
+        control.setCustomValidity('');
+        const value = control.value || '';
+        const validity = control.validity;
+        const blank = control.required && !['radio', 'checkbox'].includes(control.type) && !value.trim();
+        let message = '';
+        if (validity.valueMissing || blank) {
+          if (control.id === 'b-prenom') message = text.validation.firstName;
+          else if (control.id === 'nom') message = text.validation.name;
+          else if (control.type === 'email') message = text.validation.email;
+          else if (control.id === 'niveau' || control.id === 'b-niveau') message = text.validation.level;
+          else if (control.name === 'comprehension') message = text.validation.answer;
+          else message = text.validation.required;
+        } else if (control.type === 'email' && validity.typeMismatch) {
+          message = text.validation.emailInvalid;
+        } else if (control.maxLength >= 0 && value.length > control.maxLength) {
+          message = text.validation.maxLength(control.maxLength);
+        } else if (validity.patternMismatch || validity.tooShort || validity.badInput || validity.rangeOverflow || validity.rangeUnderflow || validity.stepMismatch) {
+          message = text.validation.invalid;
+        }
+        control.setCustomValidity(message);
+      }
+
+      const refresh = () => controls.forEach(validate);
+      controls.forEach(control => control.addEventListener('invalid', () => validate(control)));
+      // Refresh the whole radio group so a previously required answer clears on selection.
+      form.addEventListener('input', refresh);
+      form.addEventListener('change', refresh);
+      form.addEventListener('reset', () => controls.forEach(control => control.setCustomValidity('')));
+      form.addEventListener('submit', event => {
+        refresh();
+        if (!form.checkValidity()) {
+          event.preventDefault();
+          form.reportValidity();
+        }
+      });
+      refresh();
+    });
+  }
+
+  /* Arrow keys follow the visual direction of each tablist, including Hebrew. */
   function enhanceTabs(list, selector, onSelect) {
     if (!list) return null;
     const tabs = $$(selector, list);
@@ -45,9 +178,10 @@
       tab.addEventListener('click', () => select(index, { user: true }));
       tab.addEventListener('keydown', event => {
         let next = index;
+        const forward = isRTL(list) ? -1 : 1;
         switch (event.key) {
-          case 'ArrowRight': next = (index + 1) % tabs.length; break;
-          case 'ArrowLeft': next = (index - 1 + tabs.length) % tabs.length; break;
+          case 'ArrowRight': next = (index + forward + tabs.length) % tabs.length; break;
+          case 'ArrowLeft': next = (index - forward + tabs.length) % tabs.length; break;
           case 'Home': next = 0; break;
           case 'End': next = tabs.length - 1; break;
           default: return;
@@ -77,23 +211,30 @@
 
     const tabs = enhanceTabs(list, '.demo-tab', (index, tab) => {
       demo.dataset.activeStep = String(index);
-      if (counter) counter.textContent = `${String(index + 1).padStart(2, '0')} / ${String(count).padStart(2, '0')}`;
+      if (counter) {
+        counter.dir = 'ltr';
+        counter.textContent = `${String(index + 1).padStart(2, '0')} / ${String(count).padStart(2, '0')}`;
+      }
       if (progress) {
         progress.max = count;
         progress.value = index + 1;
-        progress.textContent = `${index + 1} sur ${count}`;
-        progress.setAttribute('aria-valuetext', `Étape ${index + 1} sur ${count} : ${stepLabels[index]}`);
+        progress.textContent = text.demo.progress(index + 1, count);
+        progress.setAttribute('aria-valuetext', text.demo.step(index + 1, count, stepLabels[index]));
       }
       if (previous) {
         previous.hidden = index === 0;
         previous.disabled = index === 0;
+        const arrow = document.createElement('span');
+        arrow.setAttribute('aria-hidden', 'true');
+        arrow.textContent = isRTL(list) ? '→' : '←';
+        previous.replaceChildren(arrow, document.createTextNode(` ${text.demo.previous}`));
       }
       if (next) {
         next.hidden = index === count - 1;
         const arrow = document.createElement('span');
         arrow.setAttribute('aria-hidden', 'true');
-        arrow.textContent = '→';
-        next.replaceChildren(document.createTextNode(`${stepLabels[index + 1] || 'Suivant'} `), arrow);
+        arrow.textContent = isRTL(list) ? '←' : '→';
+        next.replaceChildren(document.createTextNode(`${stepLabels[index + 1] || text.demo.next} `), arrow);
       }
       if (finish) finish.hidden = index !== count - 1;
     });
@@ -129,8 +270,8 @@
     const toggle = $('#translation-toggle');
     const translation = $('#full-translation');
     if (toggle && translation) {
-      const showLabel = toggle.dataset.labelShow || 'Voir la traduction complète';
-      const hideLabel = toggle.dataset.labelHide || 'Masquer la traduction';
+      const showLabel = toggle.dataset.labelShow || text.translation.show;
+      const hideLabel = toggle.dataset.labelHide || text.translation.hide;
       toggle.type = 'button';
       toggle.hidden = false;
       toggle.setAttribute('aria-controls', translation.id);
@@ -179,11 +320,9 @@
       keyword.className = 'hebrew';
       keyword.textContent = 'מֵאֵימָתַי';
       const introduction = document.createElement('strong');
-      introduction.textContent = correct ? 'Exact. ' : 'Regardez le premier mot : ';
+      introduction.textContent = correct ? text.quiz.correct : text.quiz.hint;
       feedback.replaceChildren(introduction, keyword);
-      feedback.append(document.createTextNode(correct
-        ? ' signifie « à partir de quand ». La question porte sur le moment où commence le temps de récitation du Chéma du soir.'
-        : ', « à partir de quand ». Il introduit une question sur le début d’une période. Essayez à nouveau.'));
+      feedback.append(document.createTextNode(correct ? text.quiz.explanation : text.quiz.correction));
       feedback.classList.toggle('is-correct', correct);
       feedback.classList.toggle('is-incorrect', !correct);
       feedback.hidden = false;
@@ -193,6 +332,7 @@
     options.forEach(option => option.addEventListener('change', clearFeedback));
     if (retry) {
       retry.type = 'button';
+      retry.textContent = text.quiz.retry;
       retry.addEventListener('click', () => {
         form.reset();
         clearFeedback();
@@ -206,11 +346,7 @@
   function initProfiles() {
     const list = $('#profile-tabs');
     const contactProfile = $('#contact-profile');
-    const labels = {
-      beginner: 'Je débute',
-      progress: 'J’étudie, mais je rencontre des difficultés',
-      autonomy: 'Je souhaite devenir autonome'
-    };
+    const labels = text.profiles;
     const remember = profile => {
       if (contactProfile && labels[profile]) contactProfile.value = labels[profile];
     };
@@ -249,14 +385,17 @@
     firstName.addEventListener('input', () => firstName.setCustomValidity(''));
     form.addEventListener('submit', event => {
       event.preventDefault();
-      firstName.setCustomValidity(firstName.value.trim() ? '' : 'Indiquez votre prénom.');
+      firstName.setCustomValidity(firstName.value.trim() ? '' : text.validation.firstName);
       if (!form.reportValidity()) return;
+      const selectedLevel = level.selectedOptions[0];
+      const levelLabel = selectedLevel ? selectedLevel.textContent.trim() : level.value.trim();
+      const line = (label, value) => `${label}${text.whatsapp.separator}${value}`;
       const lines = [
-        'Bonjour Rav, je souhaite bénéficier du bilan pédagogique gratuit.',
-        `Prénom : ${firstName.value.trim()}`,
-        `Niveau : ${level.value.trim()}`
+        text.whatsapp.greeting,
+        line(text.whatsapp.firstName, firstName.value.trim()),
+        line(text.whatsapp.level, levelLabel)
       ];
-      if (objective && objective.value.trim()) lines.push(`Expérience, difficultés et objectif : ${objective.value.trim()}`);
+      if (objective && objective.value.trim()) lines.push(line(text.whatsapp.objective, objective.value.trim()));
       // Opens a draft. The visitor still chooses whether to send it in WhatsApp.
       window.location.assign(`https://wa.me/972528917509?text=${encodeURIComponent(lines.join('\n'))}`);
     });
@@ -280,6 +419,7 @@
       toggle.hidden = !narrow.matches;
       nav.hidden = narrow.matches && !opened;
       toggle.setAttribute('aria-expanded', String(!narrow.matches || opened));
+      toggle.setAttribute('aria-label', opened ? text.navigation.close : text.navigation.open);
       toggle.classList.toggle('is-open', opened);
       nav.classList.toggle('is-open', opened);
       if (header) header.classList.toggle('is-open', opened);
@@ -412,6 +552,7 @@
   }
 
   function init() {
+    initFormValidation();
     initDemo();
     initTranslation();
     initQuiz();

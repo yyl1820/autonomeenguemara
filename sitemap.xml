@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://autonomeenguemara.fr/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://autonomeenguemara.fr/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://autonomeenguemara.fr/hebreu/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://autonomeenguemara.fr/english/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://autonomeenguemara.fr/" />
+  </url>
+  <url>
+    <loc>https://autonomeenguemara.fr/hebreu/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://autonomeenguemara.fr/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://autonomeenguemara.fr/hebreu/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://autonomeenguemara.fr/english/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://autonomeenguemara.fr/" />
+  </url>
+  <url>
+    <loc>https://autonomeenguemara.fr/english/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://autonomeenguemara.fr/" />
+    <xhtml:link rel="alternate" hreflang="he" href="https://autonomeenguemara.fr/hebreu/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://autonomeenguemara.fr/english/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://autonomeenguemara.fr/" />
+  </url>
+</urlset>

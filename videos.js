@@ -3,6 +3,22 @@
   'use strict';
 
   const validVideoId = /^[A-Za-z0-9_-]{11}$/;
+  const language = (document.documentElement.lang || 'fr').toLowerCase().split(/[-_]/)[0];
+  const dictionaries = {
+    fr: {
+      title: 'Témoignage — Autonome en Guemara', loading: 'Chargement de la vidéo…',
+      error: 'Le lecteur ne s’est pas chargé. Ouvrez la vidéo sur YouTube.'
+    },
+    he: {
+      title: 'סרטון — עצמאות בגמרא', loading: 'הסרטון נטען…',
+      error: 'הנגן לא נטען. אפשר לפתוח את הסרטון ב-YouTube.'
+    },
+    en: {
+      title: 'Video — Gemara Independence', loading: 'Loading video…',
+      error: 'The player could not be loaded. Open the video on YouTube.'
+    }
+  };
+  const text = Object.prototype.hasOwnProperty.call(dictionaries, language) ? dictionaries[language] : dictionaries.fr;
   let active = null;
 
   function readStartSeconds(raw) {
@@ -50,13 +66,13 @@
     });
     iframe.addEventListener('error', () => {
       if (state.iframe === iframe && state.status) {
-        state.status.textContent = 'Le lecteur ne s’est pas chargé. Ouvrez la vidéo sur YouTube.';
+        state.status.textContent = text.error;
       }
     });
 
     active = state;
     state.iframe = iframe;
-    if (state.status) state.status.textContent = 'Chargement de la vidéo…';
+    if (state.status) state.status.textContent = text.loading;
     state.launch.hidden = true;
     state.player.classList.add('is-loaded');
     state.card.classList.add('is-playing');
@@ -112,7 +128,7 @@
       // Invalid data leaves the ordinary YouTube link fully functional.
       if (!validVideoId.test(id) || !launch || !card) return;
 
-      const title = (player.dataset.videoTitle || '').trim() || 'Témoignage — Autonome en Guemara';
+      const title = (player.dataset.videoTitle || '').trim() || text.title;
       const start = readStartSeconds(player.dataset.videoStart);
       const close = card.querySelector('.video-close');
       const status = card.querySelector('.video-status');
